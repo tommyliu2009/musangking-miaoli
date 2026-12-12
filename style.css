@@ -33,11 +33,23 @@
 }
 
 .brand-name {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-sm);
   font-family: var(--font-display);
   font-size: var(--text-xl, 1.35rem);
   color: var(--color-ink);
   text-decoration: none;
   font-weight: 400;
+}
+
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  object-fit: cover;
+  border-radius: var(--radius-pill);
+  border: var(--rule-hair) solid var(--color-rule);
+  flex-shrink: 0;
 }
 
 .nav-links {
